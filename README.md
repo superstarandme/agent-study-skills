@@ -42,9 +42,9 @@ Pass a target directory to install elsewhere: `./install.sh path/to/skills`.
 
 ## Examples
 
-Realistic sample sessions live in [`examples/`](examples/): a [self-test session](examples/self-test-session.md) and a [note-to-questions session](examples/note-to-questions-session.md).
+Realistic sample sessions live in [`examples/`](examples/): a [self-test session](examples/self-test-session.md) and a [note-to-questions session](examples/note-to-questions-session.md), and a [debug-coach session](examples/debug-coach-session.md).
 
-Want to add a skill? See [CONTRIBUTING.md](CONTRIBUTING.md). Release history is in [CHANGELOG.md](CHANGELOG.md).
+Questions? See the [FAQ](docs/FAQ.md). Want to add a skill? See [CONTRIBUTING.md](CONTRIBUTING.md). Release history is in [CHANGELOG.md](CHANGELOG.md).
 
 ## Why these skills?
 
