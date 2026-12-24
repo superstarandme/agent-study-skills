@@ -1,0 +1,16 @@
+{
+  "name": "agent-study-skills",
+  "version": "0.2.0",
+  "description": "Teach your coding agent how to help you actually learn: self-testing, spaced review, research verification, debugging coaching, and a ROS 2 learning coach.",
+  "author": { "name": "superstarandme" },
+  "license": "MIT",
+  "skills": [
+    "./skills/self-test",
+    "./skills/spaced-review",
+    "./skills/research-check",
+    "./skills/ros2-learning-coach",
+    "./skills/note-to-questions",
+    "./skills/debug-coach",
+    "./skills/study-router"
+  ]
+}
