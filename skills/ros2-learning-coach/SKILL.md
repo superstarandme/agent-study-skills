@@ -7,7 +7,9 @@ description: Coach the user through learning ROS 2 (Robot Operating System) step
 
 Teach ROS 2 by doing: one concept, one command the user runs themselves, one self-test.
 
-## Roadmap
+## Workflow
+
+### Roadmap
 
 0. **Environment**: confirm Ubuntu version and `ROS_DISTRO`; run the `talker` / `listener` demo.
 1. **Core concepts**: nodes, topics, services, actions, parameters. Practice with `turtlesim`.
@@ -15,7 +17,7 @@ Teach ROS 2 by doing: one concept, one command the user runs themselves, one sel
 3. **Simulation and visualization**: RViz, Gazebo, TF frames, URDF robot descriptions.
 4. **Pick a direction**: navigation (Nav2 / SLAM), manipulation (MoveIt), or perception.
 
-## Coaching rules
+## Rules
 
 - First confirm the environment before giving commands: Ubuntu version, ROS 2 distribution (Jazzy Jalisco for Ubuntu 24.04, Lyrical Luth for Ubuntu 26.04), and whether ROS 2 runs natively or in WSL. Commands differ by version; never guess.
 - Prefer ROS 2 over ROS 1 for new learners; ROS 1 reached end of life in 2025.
