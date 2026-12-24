@@ -4,6 +4,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+import validate_skills
 from validate_skills import parse_frontmatter, validate
 
 GOOD = """---
@@ -43,3 +44,23 @@ class TestValidate(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestCheckIndexes(unittest.TestCase):
+    def test_readme_missing_skill_is_error(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "skills").mkdir()
+            (root / "README.md").write_text("# nothing here", encoding="utf-8")
+            errors = validate_skills.check_indexes(root / "skills", {"self-test"})
+            self.assertTrue(any("missing from table" in e for e in errors))
+
+    def test_manifest_mismatch_is_error(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "skills").mkdir()
+            (root / ".claude-plugin").mkdir()
+            (root / ".claude-plugin" / "plugin.json").write_text(
+                '{"skills": ["./skills/other"]}', encoding="utf-8")
+            errors = validate_skills.check_indexes(root / "skills", {"self-test"})
+            self.assertTrue(any("plugin.json" in e for e in errors))
