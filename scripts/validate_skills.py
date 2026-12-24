@@ -40,6 +40,9 @@ def validate(skills_dir=SKILLS_DIR):
             errors.append(f"{path}: description missing or too short")
         if len(body.strip()) < 200:
             errors.append(f"{path}: body too short")
+        for section in ("## Workflow", "## Rules"):
+            if section not in body:
+                errors.append(f"{path}: missing '{section}' section (execution contract)")
     errors.extend(check_indexes(skills_dir, {p.parent.name for p in skill_files}))
     return errors
 
