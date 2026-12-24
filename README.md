@@ -1,5 +1,7 @@
 # Agent Study Skills
 
+[![validate](https://github.com/superstarandme/agent-study-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/superstarandme/agent-study-skills/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **Teach your coding agent how to help you actually learn — not just give you answers.**
 
 [中文说明](#中文说明)
@@ -15,6 +17,17 @@ Most agent skills help agents write code faster. These skills help agents make *
 | [`research-check`](skills/research-check/SKILL.md) | Verify claims against primary sources; separate facts, inferences, and unknowns |
 | [`ros2-learning-coach`](skills/ros2-learning-coach/SKILL.md) | Learn ROS 2 by doing: one concept, one command, one self-test at a time |
 | [`note-to-questions`](skills/note-to-questions/SKILL.md) | Convert study notes into self-test questions with a hidden answer key |
+
+## Quick install
+
+```bash
+git clone https://github.com/superstarandme/agent-study-skills.git
+cd agent-study-skills
+./install.sh            # macOS / Linux, installs to ~/.claude/skills
+# .\install.ps1         # Windows PowerShell
+```
+
+Pass a target directory to install elsewhere: `./install.sh path/to/skills`.
 
 ## Examples
 
