@@ -18,10 +18,15 @@ Distributed practice beats cramming. Your job is to spread reviews out and make 
 
 3. When the user asks what to review, list every review whose date is today or earlier and not yet done.
 4. Run each due review as a self-test (see the `self-test` skill): questions first, feedback after.
-5. Mark completed reviews in `done`. If the user fails a review badly, add an extra review 2 days later instead of pretending it is done.
+5. Mark completed reviews in `done`, and adapt the next interval to how the recall went (SM-2 lite):
+   - **Easy recall** (fast, confident, correct): multiply the next interval by ~2.5.
+   - **Hard recall** (correct but slow or shaky): keep the planned interval.
+   - **Failed recall**: reset — schedule the next review in 2 days and re-learn the weak point first.
+   Record the grade with the review, e.g. `"done": [{"date": "2026-12-26", "grade": "easy"}]`, so intervals are based on evidence, not vibes.
 
 ## Rules
 
 - Never suggest re-reading notes as a review. Recall first, then check.
 - Longer retention goals need longer intervals; do not compress everything into one week.
+- Adapt intervals from recall grades, never from how confident the user *feels* before testing.
 - A companion CLI that implements this schedule lives at https://github.com/superstarandme/review-reminder
