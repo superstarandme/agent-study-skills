@@ -50,16 +50,7 @@ Questions? See the [FAQ](docs/FAQ.md). Want to add a skill? See [CONTRIBUTING.md
 
 A large review of learning techniques (Dunlosky et al., 2013) found that **practice testing** and **distributed practice** have the strongest evidence, while re-reading and highlighting are weak. These skills encode exactly those two methods, plus source verification, into reusable agent instructions.
 
-## Install
-
-Copy the skill folders you want into your agent's skills directory, for example:
-
-```bash
-git clone https://github.com/superstarandme/agent-study-skills.git
-cp -r agent-study-skills/skills/self-test ~/.claude/skills/
-```
-
-Works with any agent that reads `SKILL.md` files (Claude Code, Codex, Cursor, Gemini CLI, and others).
+Works with any agent that reads `SKILL.md` files (Claude Code, Codex, Cursor, Gemini CLI, and others). To install a single skill, copy just its folder: `cp -r skills/self-test ~/.claude/skills/`.
 
 ## Validate
 
@@ -76,7 +67,7 @@ python3 -m unittest discover -s tests -v
 
 七个技能：`self-test` 自测出题与批改、`spaced-review` 间隔复习排期、`research-check` 一手来源查证、`ros2-learning-coach` ROS 2 陪练学习、`note-to-questions` 把笔记变成自测题、`debug-coach` 陪练调试找根因、`study-router` 帮你选对技能。
 
-安装：把想要的技能文件夹复制到你的 agent 技能目录即可，兼容所有读取 `SKILL.md` 的 agent。
+安装：`npx skills@latest add superstarandme/agent-study-skills` 一条命令搞定；或克隆后运行 `./install.sh`（Windows 用 `.\install.ps1`）。兼容所有读取 `SKILL.md` 的 agent（Claude Code、Codex、Cursor、Gemini CLI 等）。
 
 ## License
 
