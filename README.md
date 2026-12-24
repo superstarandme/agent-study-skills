@@ -16,6 +16,12 @@ Most agent skills help agents write code faster. These skills help agents make *
 | [`ros2-learning-coach`](skills/ros2-learning-coach/SKILL.md) | Learn ROS 2 by doing: one concept, one command, one self-test at a time |
 | [`note-to-questions`](skills/note-to-questions/SKILL.md) | Convert study notes into self-test questions with a hidden answer key |
 
+## Examples
+
+Realistic sample sessions live in [`examples/`](examples/): a [self-test session](examples/self-test-session.md) and a [note-to-questions session](examples/note-to-questions-session.md).
+
+Want to add a skill? See [CONTRIBUTING.md](CONTRIBUTING.md). Release history is in [CHANGELOG.md](CHANGELOG.md).
+
 ## Why these skills?
 
 A large review of learning techniques (Dunlosky et al., 2013) found that **practice testing** and **distributed practice** have the strongest evidence, while re-reading and highlighting are weak. These skills encode exactly those two methods, plus source verification, into reusable agent instructions.
