@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Validate every SKILL.md in skills/: frontmatter name/description present,
-name matches its folder, and the body is non-empty. Exits non-zero on errors."""
+name matches its folder, body non-empty, and README + plugin manifest list
+exactly the same skills (no doc drift). Exits non-zero on errors."""
+import json
 import re
 import sys
 from pathlib import Path
@@ -38,6 +40,25 @@ def validate(skills_dir=SKILLS_DIR):
             errors.append(f"{path}: description missing or too short")
         if len(body.strip()) < 200:
             errors.append(f"{path}: body too short")
+    errors.extend(check_indexes(skills_dir, {p.parent.name for p in skill_files}))
+    return errors
+
+
+def check_indexes(skills_dir, names):
+    """README table and .claude-plugin/plugin.json must list every skill."""
+    errors = []
+    root = skills_dir.parent
+    readme = root / "README.md"
+    if readme.exists():
+        text = readme.read_text(encoding="utf-8")
+        for name in sorted(names):
+            if f"skills/{name}/SKILL.md" not in text:
+                errors.append(f"README.md: skill '{name}' missing from table")
+    manifest = root / ".claude-plugin" / "plugin.json"
+    if manifest.exists():
+        listed = {Path(s).name for s in json.loads(manifest.read_text(encoding="utf-8")).get("skills", [])}
+        if listed != names:
+            errors.append(f"plugin.json: skills {sorted(listed)} != folders {sorted(names)}")
     return errors
 
 
