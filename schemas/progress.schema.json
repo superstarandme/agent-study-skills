@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "agent-study progress record",
+  "type": "object",
+  "required": ["concepts"],
+  "properties": {
+    "concepts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "last_tested", "score", "attempts", "next_review", "mastered"],
+        "properties": {
+          "name": { "type": "string" },
+          "last_tested": { "type": "string", "format": "date" },
+          "score": { "type": "number", "minimum": 0, "maximum": 10 },
+          "attempts": { "type": "integer", "minimum": 0 },
+          "next_review": { "type": "string", "format": "date" },
+          "mastered": { "type": "boolean" }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
