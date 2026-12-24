@@ -7,7 +7,9 @@ description: Route a learning request to the right study skill. Use when the use
 
 Pick one skill, say which and why in one line, then follow it. Do not blend skills in a single step.
 
-## Routing table
+## Workflow
+
+### Routing table
 
 | The user wants to… | Use |
 |---|---|
