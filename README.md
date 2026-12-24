@@ -2,7 +2,9 @@
 
 [![validate](https://github.com/superstarandme/agent-study-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/superstarandme/agent-study-skills/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-**Teach your coding agent how to help you actually learn — not just give you answers.**
+**Teach your coding agent how to help you actually learn — then prove you can do it without AI.**
+
+Flagship scenario: learning ROS 2. Other tools teach you to write a publisher; these skills make you rewrite it closed-book and pass a real communication test. See the [7-day learning experiment](docs/EXPERIMENT.md).
 
 [中文说明](#中文说明)
 
