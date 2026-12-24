@@ -14,8 +14,9 @@ Most agent skills help agents write code faster. These skills help agents make *
 | [`spaced-review`](skills/spaced-review/SKILL.md) | Schedule reviews at expanding intervals (2 / 7 / 30 days) and track what is due |
 | [`research-check`](skills/research-check/SKILL.md) | Verify claims against primary sources; separate facts, inferences, and unknowns |
 | [`ros2-learning-coach`](skills/ros2-learning-coach/SKILL.md) | Learn ROS 2 by doing: one concept, one command, one self-test at a time |
+| [`note-to-questions`](skills/note-to-questions/SKILL.md) | Convert study notes into self-test questions with a hidden answer key |
 
-## Why these four?
+## Why these skills?
 
 A large review of learning techniques (Dunlosky et al., 2013) found that **practice testing** and **distributed practice** have the strongest evidence, while re-reading and highlighting are weak. These skills encode exactly those two methods, plus source verification, into reusable agent instructions.
 
@@ -43,7 +44,7 @@ python3 -m unittest discover -s tests -v
 
 大多数 agent 技能包帮 agent 写代码更快。这套技能帮 agent 让**你**变聪明：自测、间隔复习、研究查证，基于学习科学证据，而不是感觉。
 
-四个技能：`self-test` 自测出题与批改、`spaced-review` 间隔复习排期、`research-check` 一手来源查证、`ros2-learning-coach` ROS 2 陪练学习。
+五个技能：`self-test` 自测出题与批改、`spaced-review` 间隔复习排期、`research-check` 一手来源查证、`ros2-learning-coach` ROS 2 陪练学习、`note-to-questions` 把笔记变成自测题。
 
 安装：把想要的技能文件夹复制到你的 agent 技能目录即可，兼容所有读取 `SKILL.md` 的 agent。
 
