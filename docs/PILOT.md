@@ -1,7 +1,8 @@
 # Pilot: 7-Day ROS 2 Learning Experiment
 
-We are looking for 3–5 ROS 2 beginners to test whether agent-study-skills
-actually helps people learn — measured by closed-book tests, not by vibes.
+First learner: the author, a ROS 2 beginner. The pilot starts as a
+single-learner case study (labeled as such, not proof), measured by
+closed-book tests, not by vibes. External learners welcome later.
 
 ## Who can join
 
