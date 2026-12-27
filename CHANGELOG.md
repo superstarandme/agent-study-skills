@@ -3,7 +3,7 @@
 ## Unreleased
 
 - Adaptive review intervals (SM-2 lite) in `spaced-review`: easy recall stretches the next interval ~2.5x, failed recall reschedules in 2 days.
-- 7-day ROS 2 learning experiment: protocol with anti-self-deception rules and objective rubric (`docs/EXPERIMENT.md`), day 1/2/7 test materials, pilot recruitment (`docs/PILOT.md`).
+- 7-day ROS 2 learning experiment: protocol with anti-self-deception rules and objective rubric (`docs/EXPERIMENT.md`), day 1/2/7 test materials, author-only pilot case study (`docs/PILOT.md`; not recruiting, not general proof).
 - Execution contract (`shared/execution-contract.md`) and learning-record schema (`schemas/progress.schema.json`); validator enforces Workflow/Rules sections in every skill.
 - README flagship positioning: ROS 2 practical coach — learn it, then prove you can do it without AI.
 

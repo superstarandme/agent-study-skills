@@ -1,35 +1,30 @@
-# Pilot: 7-Day ROS 2 Learning Experiment
+# Pilot: Author's Own 7-Day ROS 2 Learning Experiment
 
-First learner: the author, a ROS 2 beginner. The pilot starts as a
-single-learner case study (labeled as such, not proof), measured by
-closed-book tests, not by vibes. External learners welcome later.
+This pilot is not recruiting participants. The author is a ROS 2 beginner
+and is running the experiment on themselves first, to test whether
+agent-study-skills actually helps them learn, measured by closed-book
+tests rather than impressions.
 
-## Who can join
+## How it runs
 
-- New to ROS 2 (never written a node, or only followed a tutorial once).
-- Linux with ROS 2 installed (tell us your distro and ROS 2 version).
-- Willing to do three sessions: day 1 (baseline + guided learning),
-  day 2 (closed-book re-test), day 7 (independent variant task).
+Three sessions, following the protocol in [EXPERIMENT.md](EXPERIMENT.md):
 
-## What you get
+- Day 1: baseline test, then guided learning with the skills acting as a
+  coach that asks questions instead of handing over answers.
+- Day 2: closed-book re-test on a parallel task.
+- Day 7: independent variant task, without AI help.
 
-- A coding agent configured as a coach that questions you instead of
-  handing you answers, plus spaced-review scheduling.
-- Your own scores and a write-up of what to practice next.
+Scores use the 10-point rubric in the protocol. Spaced-review scheduling
+runs between sessions.
 
-## What we publish
+## What will be published
 
-Anonymized aggregate results only: participant count, completion rate,
-day-1/2/7 scores, no-AI independent completion rate. Failures included.
-No names, no code you wrote, without your permission.
+The author's own day-1/2/7 scores, completion, and where they got stuck,
+including failures. Results will be reported as they come out, good or bad.
 
 ## Honest limits
 
-This is a small pilot. It cannot prove the skills work for everyone,
-and we do not promise grade improvement. Protocol and rubric:
-[EXPERIMENT.md](EXPERIMENT.md).
-
-## Join
-
-Open an issue with the "pilot" label: your Linux distro, ROS 2 version,
-and which week you can start.
+This is a single-person case study by the author. It cannot prove the
+skills work for anyone else, and it is not general evidence of learning
+effectiveness. It is a first check on ourselves before asking anyone else
+to spend time on it.
