@@ -15,7 +15,7 @@ VERIFY = re.compile(r"\b(verif\w*|check\w*|test\w*|score\w*|rubric)\b", re.I)
 class SkillEvalContractTest(unittest.TestCase):
     def test_every_skill_states_verification(self):
         files = sorted((ROOT / "skills").glob("*/SKILL.md"))
-        self.assertEqual(len(files), 7)
+        self.assertEqual(len(files), 8)
         for path in files:
             with self.subTest(skill=path.parent.name):
                 self.assertRegex(path.read_text(encoding="utf-8"), VERIFY)
