@@ -21,6 +21,7 @@ Most agent skills help agents write code faster. These skills help agents make *
 | [`note-to-questions`](skills/note-to-questions/SKILL.md) | Convert study notes into self-test questions with a hidden answer key |
 | [`debug-coach`](skills/debug-coach/SKILL.md) | Coach debugging step by step: hypothesis, smallest check, cause — not silent fixes |
 | [`study-router`](skills/study-router/SKILL.md) | Not sure which skill fits? Routes your learning request to the right one |
+| [`personal-profile`](skills/personal-profile/SKILL.md) | Portable, privacy-tiered personal profile: paste once, any AI picks up your goals and red lines |
 
 ## The failure modes this fixes
 
@@ -67,7 +68,7 @@ python3 -m unittest discover -s tests -v
 
 大多数 agent 技能包帮 agent 写代码更快。这套技能帮 agent 让**你**变聪明：自测、间隔复习、研究查证，基于学习科学证据，而不是感觉。
 
-七个技能：`self-test` 自测出题与批改、`spaced-review` 间隔复习排期、`research-check` 一手来源查证、`ros2-learning-coach` ROS 2 陪练学习、`note-to-questions` 把笔记变成自测题、`debug-coach` 陪练调试找根因、`study-router` 帮你选对技能。
+八个技能：`self-test` 自测出题与批改、`spaced-review` 间隔复习排期、`research-check` 一手来源查证、`ros2-learning-coach` ROS 2 陪练学习、`note-to-questions` 把笔记变成自测题、`debug-coach` 陪练调试找根因、`study-router` 帮你选对技能、`personal-profile` 跨 AI 个人档案（分级隐私，一粘即接）。
 
 安装：`npx skills@latest add superstarandme/agent-study-skills` 一条命令搞定；或克隆后运行 `./install.sh`（Windows 用 `.\install.ps1`）。兼容所有读取 `SKILL.md` 的 agent（Claude Code、Codex、Cursor、Gemini CLI 等）。
 
